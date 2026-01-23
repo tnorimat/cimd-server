@@ -1,4 +1,4 @@
-package org.example;
+package org.example.cimd.util;
 
 import java.util.Base64;
 

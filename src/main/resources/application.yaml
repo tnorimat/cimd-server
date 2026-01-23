@@ -1,0 +1,8 @@
+server:
+    port: 8082
+    config:
+        jws-alg: PS256
+        token-endpoint: http://localhost:8080/realms/mcp-test/protocol/openid-connect/token
+spring:
+    jackson:
+        default-property-inclusion: non_null
